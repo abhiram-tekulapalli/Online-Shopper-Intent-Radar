@@ -1,13 +1,6 @@
 {
-  "buildCommand": "pip install -r requirements.txt",
-  "outputDirectory": "app",
-  "devCommand": "uvicorn app.main:app --reload",
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "installCommand": "pip install -r requirements.txt",
-  "framework": null,
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/"
-    }
-  ]
+  "buildCommand": "",
+  "framework": null
 }

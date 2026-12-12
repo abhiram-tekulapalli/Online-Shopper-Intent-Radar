@@ -1,0 +1,6 @@
+# Notebook / analysis dependencies only. Not installed for the Vercel deploy.
+-r requirements.txt
+matplotlib
+seaborn
+jupyter
+ipykernel
